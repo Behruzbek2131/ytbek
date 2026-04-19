@@ -77,3 +77,9 @@ console.log("🔥 REALNIY CHAT BOT ISHGA TUSHDI! ✅");
 
 process.once('SIGINT', () => bot.stop('SIGINT'));
 process.once('SIGTERM', () => bot.stop('SIGTERM'));
+
+const http = require('http');
+http.createServer((req, res) => {
+    res.write("Bot ishlayapti!");
+    res.end();
+}).listen(process.env.PORT || 3000);
